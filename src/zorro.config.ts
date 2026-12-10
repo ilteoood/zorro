@@ -1,5 +1,6 @@
 const getRnHostname = (): string => {
   const getDevServer =
+    // biome-ignore lint/suspicious/noReactNativeDeepImports: react-native exposes no public getDevServer
     require("react-native/Libraries/Core/Devtools/getDevServer").default;
   const devServer = getDevServer();
   return devServer.url.split("://")[1].split(":")[0];
