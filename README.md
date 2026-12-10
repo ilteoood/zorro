@@ -72,14 +72,14 @@ const useStore = create(
 
 ## Configuration Options
 
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| `name` | `string` | `'Zustand Store'` | Instance name shown in DevTools |
-| `hostname` | `string` | `'localhost'` | DevTools server hostname, for React Native it is automatically converted to 10.0.2.2 when running on Android |
-| `port` | `number` | `8000` | DevTools server port |
-| `secure` | `boolean` | `false` | Use HTTPS/WSS connection |
-| `realtime` | `boolean` | `false` | Enable/disable realtime connection to DevTools |
-| `enabled` | `boolean` | `true` | Enable/disable DevTools |
+| Option     | Type      | Default           | Description                                                                                                  |
+| ---------- | --------- | ----------------- | ------------------------------------------------------------------------------------------------------------ |
+| `name`     | `string`  | `'Zustand Store'` | Instance name shown in DevTools                                                                              |
+| `hostname` | `string`  | `'localhost'`     | DevTools server hostname, for React Native it is automatically converted to 10.0.2.2 when running on Android |
+| `port`     | `number`  | `8000`            | DevTools server port                                                                                         |
+| `secure`   | `boolean` | `false`           | Use HTTPS/WSS connection                                                                                     |
+| `realtime` | `boolean` | `false`           | Enable/disable realtime connection to DevTools                                                               |
+| `enabled`  | `boolean` | `true`            | Enable/disable DevTools                                                                                      |
 
 ## Limitations
 
@@ -102,6 +102,7 @@ Due to limitations with the Remote DevTools, time travel features like reset, co
    - Check that the Redx DevTools app is connecting to the remote server
 
 ### Performance Considerations
+
 - This middleware should be disabled in release mode
 
 ## License
